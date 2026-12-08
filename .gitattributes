@@ -1,2 +1,3 @@
-# Preserve archived bytes and audited SHA-256 hashes across operating systems.
-* -text
+reports/** linguist-generated=true
+data/** linguist-generated=true
+src/templates/*.html linguist-generated=true
