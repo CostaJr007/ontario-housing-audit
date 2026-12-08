@@ -1,5 +1,8 @@
 # Ontario Housing Audit
 
+> **Live Interactive Municipal Map:** [costajr007.github.io/ontario-housing-audit/reports/bff_2025_ontario_map.html](https://costajr007.github.io/ontario-housing-audit/reports/bff_2025_ontario_map.html)
+
+
 A reproducible municipal analysis of Ontario's **Building Faster Fund (BFF)**, residential construction and the federal **Housing Accelerator Fund (HAF)**. Maps, interactive controls, reports and project documentation are in English.
 
 ![Ontario: 18 of 50 targeted municipalities had BFF funding confirmed in the October 5, 2026 update](reports/bff_2025_linkedin.png)
